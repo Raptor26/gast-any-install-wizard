@@ -15,21 +15,21 @@ C++-расширениями (`.hh`, `.ipp`, `.inl`, `.tpp`, `.tcc`, `.C`, `.cp`
 
 ```bash
 # macOS / Linux
-pipx run --spec git+https://github.com/<you>/gast-any-wizard gast-any-install
+pipx run --spec git+https://github.com/Raptor26/gast-any-install-wizard gast-any-install
 # или
-uvx --from git+https://github.com/<you>/gast-any-wizard gast-any-install
+uvx --from git+https://github.com/Raptor26/gast-any-install-wizard gast-any-install
 ```
 
 ```powershell
 # Windows (сначала установите Python: winget install Python.Python.3.13)
-pipx run --spec git+https://github.com/<you>/gast-any-wizard gast-any-install
+pipx run --spec git+https://github.com/Raptor26/gast-any-install-wizard gast-any-install
 ```
 
 ## Запуск из клона
 
 ```bash
-git clone https://github.com/<you>/gast-any-wizard
-cd gast-any-wizard
+git clone https://github.com/Raptor26/gast-any-install-wizard
+cd gast-any-install-wizard
 python3 -m gast_any_wizard        # macOS/Linux
 py -m gast_any_wizard             # Windows
 ```

@@ -5,8 +5,8 @@
 Только стандартная библиотека, зависимостей нет.
 
 Запуск:
-  pipx run --spec git+https://github.com/<you>/gast-any-wizard gast-any-install
-  uvx --from git+https://github.com/<you>/gast-any-wizard gast-any-install
+  pipx run --spec git+https://github.com/Raptor26/gast-any-install-wizard gast-any-install
+  uvx --from git+https://github.com/Raptor26/gast-any-install-wizard gast-any-install
   python -m gast_any_wizard          (из клона репозитория)
 
 Ветки:
