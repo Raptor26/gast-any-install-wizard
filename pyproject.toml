@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gast-any-wizard"
+version = "0.1.0"
+description = "Interactive cross-platform installer wizard for gast-any (grep-ast + offline tree-sitter grammars)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+gast-any-install = "gast_any_wizard:cli"
+
+[tool.hatch.build.targets.wheel]
+packages = ["gast_any_wizard"]
